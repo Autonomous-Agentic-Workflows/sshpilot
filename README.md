@@ -1,3 +1,5 @@
+> Imported copy of [mfat/sshpilot](https://github.com/mfat/sshpilot) by mfat, kept for reference.
+
 **SSH Pilot** is a user-friendly SSH and SFTP client for Linux and macOS
 
 [![Latest release](https://img.shields.io/github/v/release/mfat/sshpilot)](https://github.com/mfat/sshpilot/releases/latest)
